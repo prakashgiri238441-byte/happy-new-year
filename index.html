@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Moment 2027</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <canvas id="fireworks"></canvas>
+    <div id="balloonLayer"></div>
+    <div id="confettiLayer"></div>
+
+    <!-- PAGE 1: GRAND WELCOME -->
+    <section class="page active" id="page1">
+
+        <header class="navbar">
+            <span>🇳🇵 NEPAL</span>
+            <span class="nav-heart">✦</span>
+            <span>🇯🇵 JAPAN</span>
+        </header>
+
+        <main class="hero">
+
+            <div class="ornament">✧ ✦ ✧ ✦ ✧</div>
+
+            <p class="eyebrow">
+                A NIGHT FULL OF MAGIC
+            </p>
+
+            <h1 class="hero-title">
+                Happy New Year
+            </h1>
+
+            <h2 class="hero-year">2027</h2>
+
+            <div class="gold-line"></div>
+
+            <p class="hero-subtitle">
+                Two Countries, One Moment,<br>
+                Endless Memories.
+            </p>
+
+            <div class="hero-message">
+                <span>❝</span>
+                Every new year brings a new story,
+                a new hope and a beautiful beginning.
+                <span>❞</span>
+            </div>
+
+            <div class="country-line">
+                🇳🇵 Nepal <span>♡</span> 🇯🇵 Japan
+            </div>
+
+            <button class="gold-button" onclick="goToCountdown()">
+                LET THE MAGIC BEGIN <span>✦ →</span>
+            </button>
+
+            <p class="bottom-caption">
+                A BEAUTIFUL MOMENT IS WAITING FOR US
+            </p>
+
+        </main>
+
+    </section>
+
+
+    <!-- PAGE 2: COUNTDOWN -->
+    <section class="page" id="page2">
+
+        <main class="countdown-content">
+
+            <p class="eyebrow">
+                THE NIGHT WE HAVE BEEN WAITING FOR
+            </p>
+
+            <h1 class="page-title">
+                A New Beginning
+            </h1>
+
+            <h2 class="hero-year">2027</h2>
+
+            <p class="hero-subtitle">
+                Let's welcome the beautiful tomorrow.
+            </p>
+
+            <div class="japan-clock">
+                🇯🇵 JAPAN STANDARD TIME
+                <div id="japanClock">00:00:00</div>
+                <small>ASIA / TOKYO</small>
+            </div>
+
+            <div class="timer">
+
+                <div class="timer-card">
+                    <span id="days">00</span>
+                    <small>DAYS</small>
+                </div>
+
+                <div class="timer-card">
+                    <span id="hours">00</span>
+                    <small>HOURS</small>
+                </div>
+
+                <div class="timer-card">
+                    <span id="minutes">00</span>
+                    <small>MINUTES</small>
+                </div>
+
+                <div class="timer-card">
+                    <span id="seconds">00</span>
+                    <small>SECONDS</small>
+                </div>
+
+            </div>
+
+            <p class="countdown-text">
+                One moment. One hope. One beautiful beginning. ❤️
+            </p>
+
+            <p class="bottom-caption">
+                COUNTING DOWN TO MIDNIGHT
+            </p>
+
+        </main>
+
+    </section>
+
+
+    <!-- PAGE 3: FINAL MESSAGE -->
+    <section class="page" id="page3">
+
+        <main class="final-content">
+
+            <div class="celebration-symbol">
+                ✨ 🎆 ✨
+            </div>
+
+            <p class="eyebrow">
+                A NEW CHAPTER BEGINS
+            </p>
+
+            <h1 class="final-title">
+                Happy New Year!
+            </h1>
+
+            <h2 class="hero-year">2027</h2>
+
+            <div class="gold-line"></div>
+
+            <h2 class="dear">Dear Friend, ❤️</h2>
+
+            <div class="letter">
+
+                <p class="thank-you">
+                    Thank you for coming to the countdown
+                    with us and being a part of this
+                    beautiful moment.
+                </p>
+
+                <p>
+                    सन् २०२६ मा पूरा हुन नसकेका सपनाहरूले
+                    २०२७ मा नयाँ बाटो भेटून्। अधुरा रहेका
+                    कामहरू पूरा होऊन् र मनमा सजाइएका
+                    हरेक चाहनाले सफलताको गन्तव्य चुम्न पाऊन्।
+                </p>
+
+                <p>
+                    हरेक नयाँ बिहानले नयाँ उत्साह ल्याओस्,
+                    हरेक प्रयासले सफलताको नजिक पुर्‍याओस्।
+                    जीवनका हरेक मोडमा सुन्दर सम्भावनाहरू
+                    भेटिँदै जाऊन्।
+                </p>
+
+                <p>
+                    तपाईंका पाइला सधैँ प्रगति र सफलताको
+                    बाटोतर्फ अघि बढिरहून्। आफ्नो सपना र
+                    लक्ष्यप्रतिको विश्वास कहिल्यै कमजोर नहोस्।
+                </p>
+
+                <div class="poem">
+                    पुराना दिनका अधुरा कथाहरू<br>
+                    अब नयाँ सुरुवात बनून्।<br><br>
+
+                    बितेका समयका अपूरा सपनाहरू<br>
+                    आउने वर्षका उपलब्धि बनून्।<br><br>
+
+                    हरेक दिन आशाको किरण बनोस्,<br>
+                    हरेक यात्रा सफलताको कारण बनोस्।
+                </div>
+
+                <h3 class="last-wish">
+                    May 2027 be your most beautiful beginning. ❤️
+                </h3>
+
+                <p class="signature">
+                    With lots of good wishes ✨
+                </p>
+
+            </div>
+
+            <button class="gold-button" onclick="sendMessage()">
+                💌 SEND THIS MESSAGE
+            </button>
+
+            <p id="shareStatus"></p>
+
+        </main>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
